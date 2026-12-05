@@ -1,0 +1,10 @@
+=== University Assignment Storage using HDFS (Module 2 - Chapter 3) ===
+Status: Simulated HDFS storage (Hadoop binary not found in standard PATH)
+HDFS Path: /user/university/assignments
+Default Replication Factor: 3 | Block Size: 128 MB
+
+Stored Assignments:
+ - assign_cse_os_s101.txt | 187 bytes | Target: /user/university/assignments/assign_cse_os_s101.txt
+ - assign_cse_dbms_s102.txt | 189 bytes | Target: /user/university/assignments/assign_cse_dbms_s102.txt
+ - assign_cse_cn_s104.txt | 179 bytes | Target: /user/university/assignments/assign_cse_cn_s104.txt
+ - assign_cse_bda_s106.txt | 198 bytes | Target: /user/university/assignments/assign_cse_bda_s106.txt

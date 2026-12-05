@@ -1,0 +1,95 @@
+Dynamic E-Commerce Product Catalog Report (ecommerce_db.products)
+Total products: 5
+
+Catalog Items:
+[
+  {
+    "sku": "APPR-201",
+    "name": "Cotton Handloom Kurta",
+    "category": "Apparel",
+    "price": 1299,
+    "stock": 40,
+    "attributes": {
+      "fabric": "Pure Cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "weave": "Handloom"
+    }
+  },
+  {
+    "sku": "APPR-202",
+    "name": "Classic Denim Jacket",
+    "category": "Apparel",
+    "price": 2599,
+    "stock": 18,
+    "attributes": {
+      "fabric": "12oz Denim",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "fit": "Relaxed"
+    }
+  },
+  {
+    "sku": "ELEC-101",
+    "name": "Mechanical Wireless Keyboard",
+    "category": "Electronics",
+    "price": 4049.0,
+    "stock": 25,
+    "attributes": {
+      "layout": "75%",
+      "switches": "Tactile Brown",
+      "connectivity": "USB-C / Bluetooth"
+    }
+  },
+  {
+    "sku": "ELEC-102",
+    "name": "27-inch IPS QHD Monitor",
+    "category": "Electronics",
+    "price": 17099.0,
+    "stock": 17,
+    "attributes": {
+      "resolution": "2560x1440",
+      "refresh_rate": "165Hz",
+      "panel": "IPS"
+    }
+  },
+  {
+    "sku": "HOME-301",
+    "name": "Pour-Over Glass Coffee Carafe",
+    "category": "Home & Kitchen",
+    "price": 999,
+    "stock": 30,
+    "attributes": {
+      "capacity_ml": 600,
+      "material": "Borosilicate Glass"
+    }
+  }
+]
+
+Category Summary:
+[
+  {
+    "_id": "Apparel",
+    "product_count": 2,
+    "total_stock": 58,
+    "avg_price": 1949.0
+  },
+  {
+    "_id": "Electronics",
+    "product_count": 2,
+    "total_stock": 42,
+    "avg_price": 10574.0
+  },
+  {
+    "_id": "Home & Kitchen",
+    "product_count": 1,
+    "total_stock": 30,
+    "avg_price": 999.0
+  }
+]

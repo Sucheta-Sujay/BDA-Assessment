@@ -1,0 +1,33 @@
+Employee Salary Analysis using Apache Hive Report
+Status: Hive CLI not installed; executed HiveQL logic & generated HQL script
+
+HiveQL Queries:
+CREATE DATABASE IF NOT EXISTS hr_analytics;
+USE hr_analytics;
+
+CREATE EXTERNAL TABLE IF NOT EXISTS employees_ext (
+    emp_id INT,
+    name STRING,
+    dept STRING,
+    role STRING,
+    salary DOUBLE
+)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ','
+STORED AS TEXTFILE
+TBLPROPERTIES ('skip.header.line.count'='1');
+
+SELECT
+    dept,
+    COUNT(*) AS emp_count,
+    ROUND(SUM(salary), 2) AS total_salary,
+    ROUND(AVG(salary), 2) AS avg_salary,
+    ROUND(MAX(salary), 2) AS max_salary
+FROM employees_ext
+GROUP BY dept
+ORDER BY avg_salary DESC;
+
+Department Summary:
+{'dept': 'Engineering', 'emp_count': 3, 'total_salary': 249000.0, 'avg_salary': 83000.0, 'max_salary': 96000.0}
+{'dept': 'Analytics', 'emp_count': 2, 'total_salary': 166000.0, 'avg_salary': 83000.0, 'max_salary': 92000.0}
+{'dept': 'Operations', 'emp_count': 1, 'total_salary': 79000.0, 'avg_salary': 79000.0, 'max_salary': 79000.0}

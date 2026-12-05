@@ -1,0 +1,4 @@
+Course: CS302 - Database Management Systems
+Student: Ananya Rao (1BI23CS002)
+Submitted: 2026-11-30T06:24:02.854399
+Assignment 1: Normalization (1NF to BCNF) and relational algebra queries.

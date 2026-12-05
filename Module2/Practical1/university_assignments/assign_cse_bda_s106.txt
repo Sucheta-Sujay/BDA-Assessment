@@ -1,0 +1,4 @@
+Course: CS304 - Big Data Analytics
+Student: Kavya Shetty (1BI23CS006)
+Submitted: 2026-11-30T06:24:02.854486
+Assignment 1: HDFS block storage architecture, replication factor, and NameNode metadata.

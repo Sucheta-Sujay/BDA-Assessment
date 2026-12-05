@@ -1,0 +1,183 @@
+End-to-End Big Data Analytics Pipeline Report (Module 5 - Chapter 16)
+{
+  "generated_at": "2026-11-30T09:46:59.347822",
+  "workspace": "/home/sucheta/BDA_Practicals",
+  "modules_documented": 18,
+  "total_scripts_and_queries": 21,
+  "total_output_artifacts": 27,
+  "status": "18/18 BDA Practicals Completed"
+}
+
+Inventory by Practical Directory:
+{
+  "Module1/Practical1": {
+    "scripts": [
+      "m1_program1.py",
+      "online_shopping.py"
+    ],
+    "artifacts": [
+      "customers.csv",
+      "reviews.txt",
+      "transactions.json"
+    ],
+    "file_count": 5
+  },
+  "Module1/Practical2": {
+    "scripts": [
+      "m1_program2.py"
+    ],
+    "artifacts": [
+      "migration_summary.txt"
+    ],
+    "file_count": 2
+  },
+  "Module2/Practical1": {
+    "scripts": [
+      "m2_program1.py"
+    ],
+    "artifacts": [
+      "hdfs_assignments_report.txt"
+    ],
+    "file_count": 2
+  },
+  "Module2/Practical1/university_assignments": {
+    "scripts": [],
+    "artifacts": [
+      "assign_cse_bda_s106.txt",
+      "assign_cse_cn_s104.txt",
+      "assign_cse_dbms_s102.txt",
+      "assign_cse_os_s101.txt"
+    ],
+    "file_count": 4
+  },
+  "Module2/Practical2": {
+    "scripts": [
+      "m2_program2.py"
+    ],
+    "artifacts": [
+      "hashtag_counts.txt"
+    ],
+    "file_count": 2
+  },
+  "Module2/Practical3": {
+    "scripts": [
+      "program3.py"
+    ],
+    "artifacts": [],
+    "file_count": 1
+  },
+  "Module2/Practical3/telecom/cdr/2026/10": {
+    "scripts": [],
+    "artifacts": [
+      "cdr_20261001.csv"
+    ],
+    "file_count": 1
+  },
+  "Module2/Practical3/telecom/output": {
+    "scripts": [],
+    "artifacts": [
+      "results.txt"
+    ],
+    "file_count": 1
+  },
+  "Module3/Practical1": {
+    "scripts": [
+      "m3_program1.py"
+    ],
+    "artifacts": [
+      "library_report.txt"
+    ],
+    "file_count": 2
+  },
+  "Module3/Practical2": {
+    "scripts": [
+      "m3_program2.py"
+    ],
+    "artifacts": [
+      "student_performance_report.txt"
+    ],
+    "file_count": 2
+  },
+  "Module3/Practical3": {
+    "scripts": [
+      "m3_program3.py"
+    ],
+    "artifacts": [
+      "ecommerce_catalog_report.txt"
+    ],
+    "file_count": 2
+  },
+  "Module3/Practical4": {
+    "scripts": [
+      "m3_program4.py"
+    ],
+    "artifacts": [
+      "Telemetry.json"
+    ],
+    "file_count": 2
+  },
+  "Module4/Practical1": {
+    "scripts": [
+      "employee_salary_analysis.hql",
+      "m4_program1.py"
+    ],
+    "artifacts": [
+      "employees.csv",
+      "hive_salary_report.txt"
+    ],
+    "file_count": 4
+  },
+  "Module4/Practical2": {
+    "scripts": [
+      "m4_program2.py",
+      "student_marks_analysis.hql"
+    ],
+    "artifacts": [
+      "hive_marks_report.txt",
+      "student_marks.csv"
+    ],
+    "file_count": 4
+  },
+  "Module4/Practical3": {
+    "scripts": [
+      "m4_program3.py",
+      "pig_program3.py",
+      "sales_partition_bucket.hql"
+    ],
+    "artifacts": [
+      "clickstream_clean.csv",
+      "hive_sales_report.txt",
+      "sales_transactions.csv"
+    ],
+    "file_count": 7
+  },
+  "Module5/Practical1": {
+    "scripts": [
+      "m5_program1.py"
+    ],
+    "artifacts": [
+      "stream_processing_report.txt"
+    ],
+    "file_count": 2
+  },
+  "Module5/Practical2": {
+    "scripts": [
+      "m5_program2.py"
+    ],
+    "artifacts": [
+      "fraud_alerts.csv",
+      "fraud_detection_report.txt"
+    ],
+    "file_count": 3
+  },
+  "Module5/Practical3": {
+    "scripts": [
+      "m5_program3.py",
+      "spark_program3.py"
+    ],
+    "artifacts": [
+      "fraud_alerts.csv"
+    ],
+    "file_count": 3
+  }
+}

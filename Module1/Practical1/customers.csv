@@ -1,0 +1,7 @@
+customer_id,name,email,city,age,membership
+C101,Ananya Rao,ananya.rao@example.com,Bengaluru,24,Gold
+C102,Rahul Sharma,rahul.sharma@example.com,Delhi,31,Silver
+C103,Meera Nair,meera.nair@example.com,Kochi,28,Gold
+C104,Arjun Patel,arjun.patel@example.com,Ahmedabad,35,Bronze
+C105,Sneha Iyer,sneha.iyer@example.com,Chennai,22,Silver
+C106,Kiran Reddy,kiran.reddy@example.com,Hyderabad,29,Gold

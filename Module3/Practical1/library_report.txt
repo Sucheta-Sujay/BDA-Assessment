@@ -1,0 +1,70 @@
+Library Management System Report (library_db.Books)
+Total book titles: 5
+
+All Books:
+[
+  {
+    "book_id": "B101",
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "genre": "Data Systems",
+    "copies": 4,
+    "available": true
+  },
+  {
+    "book_id": "B102",
+    "title": "Hadoop: The Definitive Guide",
+    "author": "Tom White",
+    "genre": "Big Data",
+    "copies": 3,
+    "available": true
+  },
+  {
+    "book_id": "B103",
+    "title": "Learning Spark",
+    "author": "Jules S. Damji",
+    "genre": "Big Data",
+    "copies": 2,
+    "available": true
+  },
+  {
+    "book_id": "B104",
+    "title": "MongoDB: The Definitive Guide",
+    "author": "Shannon Bradshaw",
+    "genre": "Databases",
+    "copies": 5,
+    "available": true
+  },
+  {
+    "book_id": "B105",
+    "title": "Operating System Concepts",
+    "author": "Abraham Silberschatz",
+    "genre": "Systems",
+    "copies": 0,
+    "available": false
+  }
+]
+
+Genre Summary:
+[
+  {
+    "_id": "Databases",
+    "total_titles": 1,
+    "total_copies": 5
+  },
+  {
+    "_id": "Big Data",
+    "total_titles": 2,
+    "total_copies": 5
+  },
+  {
+    "_id": "Data Systems",
+    "total_titles": 1,
+    "total_copies": 4
+  },
+  {
+    "_id": "Systems",
+    "total_titles": 1,
+    "total_copies": 0
+  }
+]

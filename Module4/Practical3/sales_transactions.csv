@@ -1,0 +1,7 @@
+txn_id,customer_id,region,category,amount,txn_date
+T501,101,Karnataka,Electronics,24500.0,2026-10-15
+T502,102,Karnataka,Apparel,4200.0,2026-10-16
+T503,103,Maharashtra,Electronics,31800.0,2026-10-16
+T504,104,Karnataka,Groceries,2850.0,2026-10-17
+T505,105,Tamil Nadu,Electronics,19200.0,2026-10-18
+T506,106,Maharashtra,Apparel,6750.0,2026-10-18

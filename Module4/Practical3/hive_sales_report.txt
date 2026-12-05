@@ -1,0 +1,56 @@
+Sales Partitioning & Bucketing Analysis using Apache Hive Report
+Status: Hive CLI not installed; executed partitioned/bucketed HiveQL logic & generated HQL script
+
+HiveQL Queries:
+CREATE DATABASE IF NOT EXISTS retail_hive;
+USE retail_hive;
+
+SET hive.exec.dynamic.partition=true;
+SET hive.exec.dynamic.partition.mode=nonstrict;
+SET hive.enforce.bucketing=true;
+
+CREATE TABLE IF NOT EXISTS sales_staging (
+    txn_id STRING,
+    customer_id INT,
+    region STRING,
+    category STRING,
+    amount DOUBLE,
+    txn_date STRING
+)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ','
+STORED AS TEXTFILE
+TBLPROPERTIES ('skip.header.line.count'='1');
+
+CREATE TABLE IF NOT EXISTS sales_partitioned_bucketed (
+    txn_id STRING,
+    customer_id INT,
+    category STRING,
+    amount DOUBLE,
+    txn_date STRING
+)
+PARTITIONED BY (region STRING)
+CLUSTERED BY (customer_id) INTO 4 BUCKETS
+STORED AS ORC;
+
+INSERT OVERWRITE TABLE sales_partitioned_bucketed PARTITION (region)
+SELECT txn_id, customer_id, category, amount, txn_date, region
+FROM sales_staging;
+
+SELECT
+    region,
+    category,
+    COUNT(*) AS txn_count,
+    ROUND(SUM(amount), 2) AS total_revenue,
+    ROUND(AVG(amount), 2) AS avg_order_value
+FROM sales_partitioned_bucketed
+GROUP BY region, category
+ORDER BY total_revenue DESC;
+
+Revenue Summary:
+{'region': 'Maharashtra', 'category': 'Electronics', 'txn_count': 1, 'total_revenue': 31800.0, 'avg_order_value': 31800.0}
+{'region': 'Karnataka', 'category': 'Electronics', 'txn_count': 1, 'total_revenue': 24500.0, 'avg_order_value': 24500.0}
+{'region': 'Tamil Nadu', 'category': 'Electronics', 'txn_count': 1, 'total_revenue': 19200.0, 'avg_order_value': 19200.0}
+{'region': 'Maharashtra', 'category': 'Apparel', 'txn_count': 1, 'total_revenue': 6750.0, 'avg_order_value': 6750.0}
+{'region': 'Karnataka', 'category': 'Apparel', 'txn_count': 1, 'total_revenue': 4200.0, 'avg_order_value': 4200.0}
+{'region': 'Karnataka', 'category': 'Groceries', 'txn_count': 1, 'total_revenue': 2850.0, 'avg_order_value': 2850.0}

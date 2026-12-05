@@ -1,0 +1,60 @@
+College Student Database Migration (MySQL -> MongoDB)
+Total records migrated: 6
+MongoDB insert time: 10.85 ms
+
+--- MySQL Output ---
+mysql_count
+6
+student_id	name	dept	cgpa	city
+101	Aarav Sharma	CSE	8.6	Davangere
+102	Ananya Rao	ECE	9.1	Bengaluru
+103	Rohan Kulkarni	ISE	8.2	Hubballi
+104	Meera Nair	CSE	9.4	Mysuru
+105	Vikram Gowda	EEE	7.9	Harihar
+106	Kavya Shetty	CSE	8.9	Shivamogga
+
+--- MongoDB Documents ---
+[
+  {
+    "student_id": 101,
+    "name": "Aarav Sharma",
+    "dept": "CSE",
+    "cgpa": 8.6,
+    "city": "Davangere"
+  },
+  {
+    "student_id": 102,
+    "name": "Ananya Rao",
+    "dept": "ECE",
+    "cgpa": 9.1,
+    "city": "Bengaluru"
+  },
+  {
+    "student_id": 103,
+    "name": "Rohan Kulkarni",
+    "dept": "ISE",
+    "cgpa": 8.2,
+    "city": "Hubballi"
+  },
+  {
+    "student_id": 104,
+    "name": "Meera Nair",
+    "dept": "CSE",
+    "cgpa": 9.4,
+    "city": "Mysuru"
+  },
+  {
+    "student_id": 105,
+    "name": "Vikram Gowda",
+    "dept": "EEE",
+    "cgpa": 7.9,
+    "city": "Harihar"
+  },
+  {
+    "student_id": 106,
+    "name": "Kavya Shetty",
+    "dept": "CSE",
+    "cgpa": 8.9,
+    "city": "Shivamogga"
+  }
+]

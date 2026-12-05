@@ -1,0 +1,81 @@
+[
+    {
+        "transaction_id": "T5001",
+        "customer_id": "C101",
+        "date": "2026-09-12",
+        "items": [
+            {
+                "product_id": "P201",
+                "name": "Wireless Earbuds",
+                "qty": 1,
+                "price": 2499
+            },
+            {
+                "product_id": "P204",
+                "name": "Laptop Bag",
+                "qty": 1,
+                "price": 1299
+            }
+        ],
+        "payment": {
+            "mode": "UPI",
+            "status": "Success"
+        },
+        "total": 3798
+    },
+    {
+        "transaction_id": "T5002",
+        "customer_id": "C102",
+        "date": "2026-09-14",
+        "items": [
+            {
+                "product_id": "P202",
+                "name": "Running Shoes",
+                "qty": 2,
+                "price": 1999
+            }
+        ],
+        "payment": {
+            "mode": "Credit Card",
+            "status": "Success"
+        },
+        "total": 3998
+    },
+    {
+        "transaction_id": "T5003",
+        "customer_id": "C103",
+        "date": "2026-09-18",
+        "items": [
+            {
+                "product_id": "P203",
+                "name": "Smart Watch",
+                "qty": 1,
+                "price": 3999
+            }
+        ],
+        "payment": {
+            "mode": "Net Banking",
+            "status": "Failed"
+        },
+        "total": 3999,
+        "coupon": "FESTIVE10"
+    },
+    {
+        "transaction_id": "T5004",
+        "customer_id": "C105",
+        "date": "2026-09-21",
+        "items": [
+            {
+                "product_id": "P201",
+                "name": "Wireless Earbuds",
+                "qty": 1,
+                "price": 2499
+            }
+        ],
+        "payment": {
+            "mode": "UPI",
+            "status": "Success"
+        },
+        "total": 2499
+    }
+]

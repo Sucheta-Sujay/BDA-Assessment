@@ -1,0 +1,40 @@
+Student Academic Marks Analysis using Apache Hive Report
+Status: Hive CLI not installed; executed HiveQL logic & generated HQL script
+
+HiveQL Queries:
+CREATE DATABASE IF NOT EXISTS academic_hive;
+USE academic_hive;
+
+CREATE EXTERNAL TABLE IF NOT EXISTS student_marks_ext (
+    usn STRING,
+    name STRING,
+    subject STRING,
+    marks INT
+)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ','
+STORED AS TEXTFILE
+TBLPROPERTIES ('skip.header.line.count'='1');
+
+SELECT
+    subject,
+    COUNT(*) AS total_students,
+    ROUND(AVG(marks), 2) AS avg_marks,
+    MAX(marks) AS highest_marks,
+    MIN(marks) AS lowest_marks,
+    SUM(CASE WHEN marks >= 40 THEN 1 ELSE 0 END) AS passed_count
+FROM student_marks_ext
+GROUP BY subject
+ORDER BY avg_marks DESC;
+
+Subject Summary:
+{'subject': 'Big Data Analytics', 'total_students': 3, 'avg_marks': 83.0, 'highest_marks': 94, 'lowest_marks': 67, 'passed_count': 3}
+{'subject': 'Cloud Computing', 'total_students': 3, 'avg_marks': 76.67, 'highest_marks': 91, 'lowest_marks': 54, 'passed_count': 3}
+
+Grades:
+1BI23CS001 - Aarav Sharma: 88 (Distinction)
+1BI23CS002 - Ananya Rao: 94 (Distinction)
+1BI23CS003 - Rohan Kulkarni: 67 (First Class)
+1BI23CS004 - Meera Nair: 91 (Distinction)
+1BI23CS005 - Vikram Gowda: 54 (Pass)
+1BI23CS006 - Kavya Shetty: 85 (Distinction)

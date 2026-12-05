@@ -1,0 +1,63 @@
+Student Performance Analysis Report (college_db.Student)
+Total students analyzed: 6
+
+Department Summary:
+[
+  {
+    "_id": "CSE",
+    "student_count": 3,
+    "avg_marks": 86.0,
+    "max_marks": 94,
+    "avg_attendance": 89.83
+  },
+  {
+    "_id": "ISE",
+    "student_count": 1,
+    "avg_marks": 85.0,
+    "max_marks": 85,
+    "avg_attendance": 89.0
+  },
+  {
+    "_id": "ECE",
+    "student_count": 2,
+    "avg_marks": 79.5,
+    "max_marks": 91,
+    "avg_attendance": 85.75
+  }
+]
+
+High Performers:
+[
+  {
+    "roll_no": "CS02",
+    "name": "Ananya Rao",
+    "dept": "CSE",
+    "sem": 6,
+    "marks": 94,
+    "attendance": 96.5
+  },
+  {
+    "roll_no": "EC01",
+    "name": "Meera Nair",
+    "dept": "ECE",
+    "sem": 6,
+    "marks": 91,
+    "attendance": 94.0
+  },
+  {
+    "roll_no": "CS01",
+    "name": "Aarav Sharma",
+    "dept": "CSE",
+    "sem": 6,
+    "marks": 88,
+    "attendance": 92.0
+  },
+  {
+    "roll_no": "IS01",
+    "name": "Kavya Shetty",
+    "dept": "ISE",
+    "sem": 6,
+    "marks": 85,
+    "attendance": 89.0
+  }
+]

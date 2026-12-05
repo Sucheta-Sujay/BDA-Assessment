@@ -1,0 +1,7 @@
+Transaction_ID,Customer_ID,Amount,Location,Risk_Score,Status
+T1,C1,2000,Mysuru,100,FRAUD
+T2,C1,3000,Mumbai,100,FRAUD
+T3,C1,90000,Delhi,100,FRAUD
+T4,C2,450,Bengaluru,60,FRAUD
+T5,C2,800,Bengaluru,60,FRAUD
+T6,C2,300,Bengaluru,60,FRAUD
